@@ -31,6 +31,8 @@ Annab võimaluse inimestele teha otseülekandeid.
  + Jira tarkvaras issude loomine ja laiendamine
  + Wiki koostamine
 
+Jira lnik https://liisikuuskull.atlassian.net/jira/software/projects/VX2022/boards/1/backlog?selectedIssue=VX2022-1
+
 ### Tiimi liikmed 
 
   - Karl Erik Kaselaan _TA-21_
