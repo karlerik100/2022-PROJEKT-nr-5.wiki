@@ -17,11 +17,23 @@ Annab võimaluse inimestele teha otseülekandeid.
  + Andmebaasidemudeli loomine
 ![Andmebaaside mudel drawio (1)](https://user-images.githubusercontent.com/91615781/156728640-3a3be518-b44e-4d3b-b572-7dcb717c4da4.png)
 
- + Jira tarkvaraga tutvumine
+ + Jira tarkvaraga tutvumine, issude loomine
  + Meie tarkvara kasutajad, nende õigused ja info mida iga roll vajab.
 ![User drawio](https://user-images.githubusercontent.com/91615781/156734218-a7717ee9-c071-488d-9c4d-d0385b8df984.png)
 
 3. Päev
- + Jira tarkvaras issude loomine
+ + Jira tarkvaras issude loomine ja laiendamine
  + Wiki koostamine
+
+### Tiimi liikmed 
+
+  - Karl Erik Kaselaan _TA-21_
+  - Liisi Kuusküll _TA-21_
+  - Marten Saar _TAK-21_
+  - Krista Kallas _TAK-21_
+  - Kaarel Kallas _TAK-20_
+  
+
+
+ 
 
