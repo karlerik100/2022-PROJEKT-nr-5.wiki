@@ -20,6 +20,12 @@ Annab võimaluse inimestele teha otseülekandeid.
  + Jira tarkvaraga tutvumine, issude loomine
  + Meie tarkvara kasutajad, nende õigused ja info mida iga roll vajab.
 ![User drawio](https://user-images.githubusercontent.com/91615781/156734218-a7717ee9-c071-488d-9c4d-d0385b8df984.png)
+ + Wireframide loomine
+![IMG_20220304_112207](https://user-images.githubusercontent.com/91615781/156743903-1a575ce4-7c87-4ed3-9c89-53f23035940a.jpg)
+![IMG_20220304_112101](https://user-images.githubusercontent.com/91615781/156743910-293761ad-6132-4cdb-b8a2-dc6257698bfe.jpg)
+![IMG_20220304_112113](https://user-images.githubusercontent.com/91615781/156743912-21ac4aa5-87ba-49a4-848a-b7803a77857c.jpg)
+![IMG_20220304_112128](https://user-images.githubusercontent.com/91615781/156743918-16588c78-8552-4888-9630-e3385065ef84.jpg)
+![IMG_20220304_112149](https://user-images.githubusercontent.com/91615781/156743921-bc4961e7-a407-4330-925a-86e2c2ef274d.jpg)
 
 3. Päev
  + Jira tarkvaras issude loomine ja laiendamine
