@@ -15,7 +15,7 @@ Annab võimaluse inimestele teha otseülekandeid.
 
 2. Päev
  + Andmebaasidemudeli diagrammi loomine
-![Andmebaaside mudel drawio](https://user-images.githubusercontent.com/91615781/156723522-1af35a29-4cd1-45c0-9f8a-bf159973a138.png)
+![Andmebaaside mudel drawio (1)](https://user-images.githubusercontent.com/91615781/156728640-3a3be518-b44e-4d3b-b572-7dcb717c4da4.png)
 
  + Jira softwareiga tutvumine
  + Meie tarkvara kasutajte 
