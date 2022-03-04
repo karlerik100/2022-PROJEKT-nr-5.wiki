@@ -17,7 +17,7 @@ Annab võimaluse inimestele teha otseülekandeid.
  + Andmebaasidemudeli loomine
 ![Andmebaaside mudel drawio (1)](https://user-images.githubusercontent.com/91615781/156728640-3a3be518-b44e-4d3b-b572-7dcb717c4da4.png)
 
- + Jira softwareiga tutvumine
+ + Jira tarkvaraga tutvumine
  + Meie tarkvara kasutajad, nende õigused ja info mida iga roll vajab.
 ![User drawio](https://user-images.githubusercontent.com/91615781/156734218-a7717ee9-c071-488d-9c4d-d0385b8df984.png)
 
