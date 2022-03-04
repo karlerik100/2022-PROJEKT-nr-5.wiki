@@ -18,4 +18,4 @@ Annab võimaluse inimestele teha otseülekandeid.
 ![Andmebaaside mudel drawio (1)](https://user-images.githubusercontent.com/91615781/156728640-3a3be518-b44e-4d3b-b572-7dcb717c4da4.png)
 
  + Jira softwareiga tutvumine
- + Meie tarkvara kasutajte 
+ + Meie tarkvara kasutajte vajadused ja millist infot iga roll vajab.
